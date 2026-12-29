@@ -8,7 +8,9 @@ The UEI, CAGE, and NAICS codes are under "Company Data" in the Capabilities sect
 
 1. Create a branch and edit files in `public/`.
 2. Open a pull request into `main`.
-3. Merge it. Cloudflare then deploys `main` automatically.
+3. Merge it. Cloudflare then updates https://saberprocurement.com automatically.
+
+Do not push straight to `main`, because every push to `main` updates the live site.
 
 This repository is public, so never commit passwords, API keys, or private business information.
 
