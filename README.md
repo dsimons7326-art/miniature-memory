@@ -1,6 +1,8 @@
 # Saber Procurement website
 
-Everything in `public/` is the website. `public/index.html` is the home page.
+Everything in `public/` is the website. `public/index.html` is the home page: all the text is there, in the same order as on the screen.
+`public/style.css` holds the colors, sizes, and layout, and `public/img/` holds the photos and logo.
+The UEI, CAGE, and NAICS codes are under "Company Data" in the Capabilities section.
 
 ## Making a change
 
