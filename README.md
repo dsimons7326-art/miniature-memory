@@ -19,3 +19,6 @@ This repository is public, so never commit passwords, API keys, or private busin
 Cloudflare Workers Builds runs `npx wrangler deploy` on every push to `main`.
 The settings are in `wrangler.jsonc`. Keep `name` as it is, because it must match
 the Worker name in Cloudflare.
+
+The same build is also at https://saberprocurement.loosendz2736.workers.dev, which `public/_headers`
+keeps out of search results.
