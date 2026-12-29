@@ -3,17 +3,151 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Saber Procurement</title>
-<style>
-  body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px; box-sizing: border-box; font: 18px/1.5 system-ui, sans-serif; color: #17212b; background: #f5f7f9; }
-  h1 { margin: 0 0 8px; font-size: 36px; line-height: 1.15; }
-  p { margin: 0; }
-</style>
+<title>Saber Procurement LLC</title>
+<meta name="description" content="Sourcing, pricing, and delivery for government and commercial buyers.">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
+
+<nav aria-label="Main">
+  <a href="#about">About Us</a>
+  <a href="#capabilities">Capabilities</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Get A Quote</a>
+</nav>
+
 <main>
-  <h1>Saber Procurement</h1>
-  <p>The new site is being built here.</p>
+
+<!-- Home -->
+<section class="home">
+  <h1><img class="logo" src="/img/logo.png" width="614" height="247" alt="Saber Procurement LLC. Expertise. Commitment. Value."></h1>
+  <p>Sourcing, pricing, and delivery for government and commercial buyers.</p>
+  <a class="button" href="#contact">Request a Quote</a>
+</section>
+
+<!-- About Us -->
+<section class="about" id="about">
+  <div>
+    <h2>About Us</h2>
+    <p>Saber Procurement finds, prices, and delivers project supplies, expansion essentials, and hard-to-find specialty products, so you can focus on growth.</p>
+  </div>
+</section>
+
+<!-- Our Services -->
+<section class="services" id="services">
+  <div>
+    <h2>Our Services</h2>
+    <img src="/img/services.jpg" alt="Binders and a cup of pens on an office desk" loading="lazy">
+  </div>
+  <ol>
+    <li>
+      <span aria-hidden="true">01</span>
+      <div>
+        <h3>Project Supply</h3>
+        <p>From office and janitorial essentials to facilities and safety gear, we source and deliver what your team needs to start, run, and finish every project on time and on budget.</p>
+      </div>
+    </li>
+    <li>
+      <span aria-hidden="true">02</span>
+      <div>
+        <h3>Business Expansion</h3>
+        <p>Expanding? Let us handle the buying. Saber Procurement delivers reliable sourcing, competitive pricing, and on-time fulfillment, so you can scale without the hassle.</p>
+      </div>
+    </li>
+    <li>
+      <span aria-hidden="true">03</span>
+      <div>
+        <h3>Specialized Procurement</h3>
+        <p>Hard-to-find? Not for us. Saber Procurement specializes in sourcing niche, technical, and compliance-critical products, so you get exactly what your mission requires.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- Identify your Needs -->
+<section class="needs">
+  <h2>Identify your Needs</h2>
+  <p>Tell us what you need. We find it, price it, and deliver it, whether it's a one-time project, a growing operation, or a recurring order.</p>
+  <div class="cards">
+    <figure>
+      <img src="/img/needs-1.jpg" alt="" loading="lazy">
+      <figcaption>Project supplies from reliable, vetted sources.</figcaption>
+    </figure>
+    <figure>
+      <img src="/img/needs-2.jpg" alt="" loading="lazy">
+      <figcaption>Scaling support for new locations and inventory.</figcaption>
+    </figure>
+    <figure>
+      <img src="/img/needs-3.jpg" alt="" loading="lazy">
+      <figcaption>Recurring orders, delivered when you need them.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Quote -->
+<section class="quote">
+  <p>"Procurement is our expertise. We'll take care of it, so you can focus on yours."</p>
+</section>
+
+<!-- Capabilities -->
+<section class="capabilities" id="capabilities">
+  <h2>Capabilities</h2>
+  <p>Supplying government and commercial buyers with the products they need, on time and on budget.</p>
+  <div class="columns">
+    <div>
+      <h3>Core Competencies</h3>
+      <ul>
+        <li>Office, janitorial &amp; breakroom supplies</li>
+        <li>Facilities, MRO &amp; safety products</li>
+        <li>Hard-to-find &amp; specialty sourcing</li>
+        <li>Recurring &amp; bulk order fulfillment</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Company Data</h3>
+      <dl>
+        <div><dt>UEI:</dt> <dd>XDBGW612BGV1</dd></div>
+        <div><dt>CAGE Code:</dt> <dd>28QQ6</dd></div>
+        <div><dt>NAICS Codes:</dt> <dd>—</dd></div>
+      </dl>
+    </div>
+  </div>
+  <p class="note">Capability statement available on request.</p>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <div>
+    <h2>Let's work together.</h2>
+    <dl>
+      <dt>Phone Number</dt>
+      <dd><a href="tel:+18135881524">(813) 588-1524</a></dd>
+      <dt>Email Address</dt>
+      <dd><a href="mailto:Dsimons7326@gmail.com">Dsimons7326@gmail.com</a></dd>
+    </dl>
+  </div>
+
+  <!-- Submit opens the visitor's own email app with the message filled in. -->
+  <form id="contact-form" action="mailto:Dsimons7326@gmail.com" method="post" enctype="text/plain">
+    <h3>Contact Form</h3>
+    <label>Name* <input name="name" autocomplete="name" required></label>
+    <label>Email address* <input name="email" type="email" autocomplete="email" required></label>
+    <label>Leave a message <textarea name="message"></textarea></label>
+    <button>Submit</button>
+  </form>
+</section>
+
 </main>
+
+<script>
+  document.getElementById("contact-form").addEventListener("submit", function (event) {
+    event.preventDefault();
+    var f = this.elements;
+    var body = f.message.value + "\n\n" + f.name.value + "\n" + f.email.value;
+    location.href = this.action +
+      "?subject=" + encodeURIComponent("Quote request from " + f.name.value) +
+      "&body=" + encodeURIComponent(body);
+  });
+</script>
 </body>
 </html>
