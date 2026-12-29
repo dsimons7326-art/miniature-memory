@@ -7,7 +7,7 @@ The UEI, CAGE, and NAICS codes are under "Company Data" in the Capabilities sect
 ## Making a change
 
 1. Create a branch and edit files in `public/`.
-2. Open a pull request into `main`.
+2. Open a pull request into `main`. Cloudflare builds a preview of the branch and links it on the pull request.
 3. Merge it. Cloudflare then updates https://saberprocurement.com automatically.
 
 Do not push straight to `main`, because every push to `main` updates the live site.
@@ -19,3 +19,6 @@ This repository is public, so never commit passwords, API keys, or private busin
 Cloudflare Workers Builds runs `npx wrangler deploy` on every push to `main`.
 The settings are in `wrangler.jsonc`. Keep `name` as it is, because it must match
 the Worker name in Cloudflare.
+
+The same build is also at https://saberprocurement.loosendz2736.workers.dev, which `public/_headers`
+keeps out of search results.
